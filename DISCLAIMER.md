@@ -6,4 +6,6 @@ The images are computer renders. The display content is an illustration. The the
 
 ## Rights
 
-No redistribution or reuse license has been granted here for the original project work. All rights reserved pending a decision by the rights holders. Third-party rights remain with their owners. Pixelify Sans and IBM Plex Mono are distributed under their respective SIL OFL files in website/fonts. The site build includes Three.js under MIT and copies its notice to three-license.txt. External projects and museum photographs are not bundled.
+No redistribution or reuse license has been granted here for the original project work. All rights reserved pending a decision by the rights holders. Third-party rights remain with their owners. Pixelify Sans and IBM Plex Mono are distributed under their respective SIL OFL files in website/fonts. The site build includes Three.js under MIT and copies its notice to three-license.txt. Museum photographs are not bundled.
+
+The wordmark and winter skyline in the display textures, model and renders are adapted from [Macchina Zero](https://github.com/antirez/macchinazero/tree/ae2293ae986565027941e66f234d298d2a1563db/web) by Salvatore Sanfilippo. The [MIT notice](website/macchinazero-MIT.txt) applies to that artwork.

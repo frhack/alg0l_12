@@ -1,4 +1,4 @@
-![M0_alg0l_12 in three-quarter view, with a pixel road crossing two screens](website/renders/noglass_tre_quarti.webp)
+![M0_alg0l_12 in three-quarter view, with the Macchina Zero wordmark above a winter skyline](website/renders/noglass_tre_quarti.webp)
 
 # M0_alg0l_12
 
@@ -10,7 +10,7 @@ What if the most interesting part of a computer for local AI was the angle of it
 
 M0_alg0l_12 is an independent desktop computer concept inspired by the [Macchina Zero](https://macchinazero.com/) community and the work of [antirez](https://github.com/antirez). A Mac mini would sit behind two iPhone 12 mini displays in a shell shaped by a small Italian television.
 
-**Experimental, unofficial, unbuilt.** The renders come from the CAD. The car has yet to complete a lap.
+**Experimental, unofficial, unbuilt.** The renders come from the CAD.
 
 ## A television for the desk
 
@@ -38,7 +38,7 @@ The [reconstruction notes](documentation/REVERSE_ENGINEERING.md) explain the unc
 
 ## Local AI and the missing display driver
 
-The intended path is a local model running in [antirez/ds4](https://github.com/antirez/ds4) via Metal, a macOS interface and two synchronised views of that interface. The seam hides part of the picture. The [pixel art generator](blender/pixel_art.py) accounts for it by cropping a single canvas. This is a useful test pattern. The transport, clock synchronisation and model choice are open. There is no working client or inference benchmark here.
+The intended path is a local model running in [antirez/ds4](https://github.com/antirez/ds4) via Metal, a macOS interface and two synchronised views of that interface. The [display script](blender/banner_screens.py) places the Macchina Zero wordmark on the top phone and the winter skyline on the bottom one. Both images are static. The transport, clock synchronisation and model choice are open. There is no working client or inference benchmark here.
 
 ## What works, what needs a workbench
 
@@ -55,7 +55,7 @@ Start with [config.yaml](config.yaml) and [cad/noglass.py](cad/noglass.py). The 
 
 ## Credits and rights
 
-Industrial design inspiration by Marco Zanuso and Richard Sapper. Local inference research by antirez and ds4 contributors. The viewer uses Three.js, IBM Plex Mono and Pixelify Sans. This independent project has no affiliation with Macchina Zero, antirez, Apple or Brionvega.
+Industrial design inspiration by Marco Zanuso and Richard Sapper. Local inference research by antirez and ds4 contributors. Display artwork adapted from [Macchina Zero](https://github.com/antirez/macchinazero/tree/ae2293ae986565027941e66f234d298d2a1563db) © 2026 Salvatore Sanfilippo ([MIT](website/macchinazero-MIT.txt)). The viewer uses Three.js, IBM Plex Mono and Pixelify Sans. This independent project has no affiliation with Macchina Zero, antirez, Apple or Brionvega.
 
 Original work remains all rights reserved pending a licensing decision. Third-party notices and limitations are in the [disclaimer](DISCLAIMER.md).
 

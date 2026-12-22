@@ -1,4 +1,4 @@
-![M0_alg0l_12 di tre quarti, con una strada in pixel art sui due schermi](website/renders/noglass_tre_quarti.webp)
+![M0_alg0l_12 di tre quarti, con la scritta Macchina Zero sopra il paesaggio invernale](website/renders/noglass_tre_quarti.webp)
 
 # M0_alg0l_12
 
@@ -10,7 +10,7 @@ E se la parte più interessante di un computer per l’IA locale fosse l’incli
 
 M0_alg0l_12 è un progetto amatoriale indipendente ispirato alla community di [Macchina Zero](https://macchinazero.com/) e al lavoro di [antirez](https://github.com/antirez). L’idea è mettere un Mac mini dietro due iPhone 12 mini, dentro la sagoma di un piccolo televisore italiano.
 
-**Concept sperimentale, non ufficiale. Nessun prototipo fisico.** Le immagini sono render del CAD. L’automobile deve ancora finire il primo giro.
+**Concept sperimentale, non ufficiale. Nessun prototipo fisico.** Le immagini sono render del CAD.
 
 ## Un televisore sulla scrivania
 
@@ -38,7 +38,7 @@ Le [note di ricostruzione](documentation/REVERSE_ENGINEERING.md) distinguono sti
 
 ## IA locale e due metà dello stesso schermo
 
-Il Mac eseguirebbe un modello locale con [ds4 di antirez](https://github.com/antirez/ds4) via Metal. L’interfaccia macOS invierebbe due viste sincronizzate ai telefoni. Il [generatore di pixel art](blender/pixel_art.py) ritaglia una sola immagine tenendo conto della fascia nascosta. Restano da scegliere il protocollo, la sincronizzazione e i pesi del modello. Mancano il client e le misure di prestazione.
+Il Mac eseguirebbe un modello locale con [ds4 di antirez](https://github.com/antirez/ds4) via Metal. L’interfaccia macOS invierebbe due viste sincronizzate ai telefoni. Lo [script dei display](blender/banner_screens.py) dispone la scritta Macchina Zero sul telefono superiore e il paesaggio invernale su quello inferiore. Le due immagini sono statiche. Restano da scegliere il protocollo, la sincronizzazione e i pesi del modello. Mancano il client e le misure di prestazione.
 
 ## Stato e prossime prove
 
@@ -53,7 +53,7 @@ La [roadmap](ROADMAP.md) parte da prove piccole prima della stampa completa. Per
 
 Parti da [config.yaml](config.yaml) e [cad/noglass.py](cad/noglass.py). La [guida](documentation/COME_RIGENERARE.md) copre CadQuery, Blender, GLB e sito. Per il solo sito esegui `npm ci && npm run build` e poi `python3 -m http.server 8000 --directory website`. Vedi anche [specifiche](documentation/SPECIFICHE.md) e [fonti](references/sources.md).
 
-Design di riferimento di Marco Zanuso e Richard Sapper. Inferenza locale di antirez e dei collaboratori di ds4. Il sito usa Three.js, IBM Plex Mono e Pixelify Sans. Il progetto è indipendente da Macchina Zero, antirez, Apple e Brionvega.
+Design di riferimento di Marco Zanuso e Richard Sapper. Inferenza locale di antirez e dei collaboratori di ds4. Grafica dei display adattata da [Macchina Zero](https://github.com/antirez/macchinazero/tree/ae2293ae986565027941e66f234d298d2a1563db) © 2026 Salvatore Sanfilippo ([MIT](website/macchinazero-MIT.txt)). Il sito usa Three.js, IBM Plex Mono e Pixelify Sans. Il progetto è indipendente da Macchina Zero, antirez, Apple e Brionvega.
 
 Tutti i diritti sui materiali originali restano riservati in attesa di una decisione sulle licenze. Vedi [avvertenze e licenze di terzi](DISCLAIMER.md).
 

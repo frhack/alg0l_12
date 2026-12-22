@@ -104,3 +104,4 @@ dl{grid-template-columns:auto;gap:4px}dd{margin-bottom:12px}
 @media(max-width:360px){
  .brand{font-size:17px;gap:7px}.languages{font-size:12px}
 }
+footer .credit{font-size:13px;color:var(--dim);margin:12px 0 0}

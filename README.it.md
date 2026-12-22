@@ -1,4 +1,4 @@
-![M0_alg0l_12 di tre quarti, con la scritta Macchina Zero sopra il paesaggio invernale](website/renders/noglass_tre_quarti.webp)
+![M0_alg0l_12 di tre quarti, con la scritta Macchina Zero sopra il paesaggio invernale](website/renders/noglass_tre_quarti.webp?v=0c2c910)
 
 # M0_alg0l_12
 
@@ -22,7 +22,7 @@ Le [note di ricostruzione](documentation/REVERSE_ENGINEERING.md) distinguono sti
 
 | Fronte | Profilo | Retro |
 |---|---|---|
-| ![Fronte](website/renders/noglass_frontale.webp) | ![Profilo](website/renders/noglass_laterale.webp) | ![Retro](website/renders/noglass_posteriore.webp) |
+| ![Fronte](website/renders/noglass_frontale.webp?v=0c2c910) | ![Profilo](website/renders/noglass_laterale.webp) | ![Retro](website/renders/noglass_posteriore.webp) |
 
 ## Hardware
 

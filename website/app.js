@@ -7,7 +7,9 @@ const views = [
   ['posteriore', 'Rear', 'Posteriore']
 ];
 let slide = 0;
-const src = index => 'renders/noglass_' + views[index][0] + '.webp';
+// Pages versions the entry script. Carry its revision into lazy asset requests.
+const revision = new URL(import.meta.url).search;
+const src = index => 'renders/noglass_' + views[index][0] + '.webp' + revision;
 function show(index) {
   slide = (index + views.length) % views.length;
   $('dialog img').src = src(slide);
@@ -73,7 +75,7 @@ new IntersectionObserver(([entry], observer) => {
   if (!entry.isIntersecting) return;
   observer.disconnect();
   if (!document.createElement('canvas').getContext('webgl2')) return fallback();
-  import('./viewer.js').then(module => module.start(fallback)).catch(fallback);
+  import('./viewer.js' + revision).then(module => module.start(fallback)).catch(fallback);
 }, {rootMargin:'500px'}).observe($('#stage'));
 const menu = $('.menu');
 menu.onclick = () => menu.setAttribute('aria-expanded',menu.getAttribute('aria-expanded') !== 'true');

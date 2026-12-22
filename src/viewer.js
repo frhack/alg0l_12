@@ -73,7 +73,7 @@ const skins = [];                       // scocca e mascherina: diventano traspa
 let screensOn = true;
 const offMat = new THREE.MeshStandardMaterial({ color: 0x050506, roughness: 0.12, metalness: 0 });
 
-const gltf = await new GLTFLoader().loadAsync('./model.glb');
+const gltf = await new GLTFLoader().loadAsync(document.querySelector('#model a[download]').href);
     gltf.scene.traverse((o) => {
       if (!o.isMesh) return;
       const mname = o.material.name || '';

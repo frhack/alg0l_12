@@ -25,6 +25,9 @@ jobs:
       - run: |
           node --check website/app.js
           for file in website/model.glb website/renders/{hero,noglass_{frontale,tre_quarti,laterale,posteriore}}.webp; do test -s "$file" || exit 1; done
+      - name: Version asset URLs for this deployment
+        run: |
+          sed -i -E "s@(app[.]js|style[.]css|renders/hero[.]webp|model[.]glb)@\1?v=${GITHUB_SHA}@g" website/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: website

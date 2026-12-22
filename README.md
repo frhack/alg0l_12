@@ -1,4 +1,4 @@
-![M0_alg0l_12 in three-quarter view, with the Macchina Zero wordmark above a winter skyline](website/renders/noglass_tre_quarti.webp)
+![M0_alg0l_12 in three-quarter view, with the Macchina Zero wordmark above a winter skyline](website/renders/noglass_tre_quarti.webp?v=0c2c910)
 
 # M0_alg0l_12
 
@@ -22,7 +22,7 @@ The [reconstruction notes](documentation/REVERSE_ENGINEERING.md) explain the unc
 
 | Front | Side | Rear |
 |---|---|---|
-| ![Front](website/renders/noglass_frontale.webp) | ![Side](website/renders/noglass_laterale.webp) | ![Rear](website/renders/noglass_posteriore.webp) |
+| ![Front](website/renders/noglass_frontale.webp?v=0c2c910) | ![Side](website/renders/noglass_laterale.webp) | ![Rear](website/renders/noglass_posteriore.webp) |
 
 ## Hardware
 

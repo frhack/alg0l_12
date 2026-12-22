@@ -1,4 +1,4 @@
-# M0_alg0l_12 · specifiche del concept
+# alg0l_12 · specifiche del concept
 
 | Voce | Valore | Origine e limiti |
 |---|---|---|
@@ -14,7 +14,7 @@
 | Posizione Mac | 8 mm dal retro, rialzo 10 mm | verifica geometrica, supporti da progettare |
 | Scocca | rosso arancio #E84216, mascherina nera, cornice cromata | parete nominale 2,4 mm. PETG è un candidato per la stampa. Il materiale va scelto dopo le prove |
 | Griglie | 14 asole passanti per lato, altezza 1,6 mm, lunghezza circa 65 mm | nel riferimento museale un lato ha solo due coppie |
-| Inferenza | [ds4](https://github.com/antirez/ds4) su Metal | ipotesi. Pesi, memoria, SSD e prestazioni da verificare sulla specifica versione |
+| Inferenza | elaborazione locale sul Mac mini | ipotesi. Pesi, memoria, SSD e prestazioni da verificare sulla specifica versione |
 
 ## Revisione della scocca
 

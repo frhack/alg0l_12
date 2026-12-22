@@ -1,14 +1,14 @@
-![M0_alg0l_12 in three-quarter view, with the Macchina Zero wordmark above a winter skyline](website/renders/noglass_tre_quarti.webp?v=tribute)
+![alg0l_12 in three-quarter view, with a pixel lighthouse at sunset](website/renders/noglass_tre_quarti.webp?v=coast)
 
-# M0_alg0l_12
+# alg0l_12
 
 **Local intelligence. Italian design. 1964.**
 
-[The tribute](https://frhack.github.io/M0_alg0l_12/#design) · [Italiano](README.it.md) · [Gallery](https://frhack.github.io/M0_alg0l_12/#gallery) · [Open questions](https://github.com/frhack/M0_alg0l_12/issues)
+[The tribute](https://frhack.github.io/alg0l_12/#design) · [Italiano](README.it.md) · [Gallery](https://frhack.github.io/alg0l_12/#gallery) · [Open questions](https://github.com/frhack/alg0l_12/issues)
 
-**A tribute to Italian industrial design.** M0_alg0l_12 is an independent, non-commercial reinterpretation of the Brionvega Algol 11, designed by Marco Zanuso and Richard Sapper in 1964.
+**A tribute to Italian industrial design.** alg0l_12 is an independent, non-commercial reinterpretation of the Brionvega Algol 11, designed by Marco Zanuso and Richard Sapper in 1964.
 
-It began as a joke among hobbyists inspired by the [Macchina Zero](https://macchinazero.com/) community and the work of [antirez](https://github.com/antirez). What if two iPhones took the place of the picture tube, with a Mac mini behind them running local AI?
+It began as a joke among hobbyists. What if two iPhones took the place of the picture tube, with a Mac mini behind them running local AI?
 
 **Experimental, unofficial, unbuilt.** The images are renders.
 
@@ -22,7 +22,7 @@ We traced the profile from photographs of [museum object IGB-9703](https://colle
 
 | Front | Side | Rear |
 |---|---|---|
-| ![Front](website/renders/noglass_frontale.webp?v=tribute) | ![Side](website/renders/noglass_laterale.webp) | ![Rear](website/renders/noglass_posteriore.webp) |
+| ![Front](website/renders/noglass_frontale.webp?v=coast) | ![Side](website/renders/noglass_laterale.webp) | ![Rear](website/renders/noglass_posteriore.webp) |
 
 ## Hardware
 
@@ -38,13 +38,13 @@ We traced the profile from photographs of [museum object IGB-9703](https://colle
 
 ## Local AI and the missing display driver
 
-The intended path is a local model running in [antirez/ds4](https://github.com/antirez/ds4) via Metal, a macOS interface and two synchronised views of that interface. The render places the Macchina Zero wordmark on the top phone and the winter skyline on the bottom one. Both images are static. The transport, clock synchronisation and model choice are open. There is no working client or inference benchmark here.
+The Mac mini would run a local model and send two synchronised views of a macOS interface to the phones. The renders show a static test image with the project name above a lighthouse at sunset. The inference engine, model and display protocol remain open questions. No client or benchmark is available yet.
 
 ## What works, what needs a workbench
 
 - **Completed** — Parametric solids, hollow case, open grilles, exported meshes and renders. Geometric checks found no volume clashes between the five parts and the simplified Mac in their final positions.
 - **In progress** — Planning the split, device retention and first print samples. The back is closed. A placement check says nothing about getting the Mac through the opening.
-- **Open problems** — [Display sync](https://github.com/frhack/M0_alg0l_12/issues/1), [printing and assembly](https://github.com/frhack/M0_alg0l_12/issues/2), [airflow and heat](https://github.com/frhack/M0_alg0l_12/issues/3).
+- **Open problems** — [Display sync](https://github.com/frhack/alg0l_12/issues/1), [printing and assembly](https://github.com/frhack/alg0l_12/issues/2), [airflow and heat](https://github.com/frhack/alg0l_12/issues/3).
 - **Help wanted** — A moving grid on two phones, a measured bezel coupon or a repeatable cooling test would each settle a real question.
 
 The [roadmap](ROADMAP.md) starts with small experiments before a full print. Read [how to contribute](CONTRIBUTING.md) and post measurements with units and uncertainty.
@@ -55,7 +55,7 @@ This public edition includes the website, renders and [concept specifications](d
 
 ## Credits and rights
 
-Industrial design inspiration by Marco Zanuso and Richard Sapper. Local inference research by antirez and ds4 contributors. Display artwork adapted from [Macchina Zero](https://github.com/antirez/macchinazero/tree/ae2293ae986565027941e66f234d298d2a1563db) © 2026 Salvatore Sanfilippo ([MIT](website/macchinazero-MIT.txt)). The site uses IBM Plex Mono and Pixelify Sans. This independent project has no affiliation with Macchina Zero, antirez, Apple or Brionvega.
+Industrial design inspiration by Marco Zanuso and Richard Sapper. Original pixel art by the alg0l_12 project. The site uses IBM Plex Mono and Pixelify Sans. This independent project has no affiliation with Apple or Brionvega.
 
 All rights reserved on original contributions. The project claims no rights over the Algol 11 design or the trademarks mentioned here. Third-party notices and limitations are in the [disclaimer](DISCLAIMER.md).
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>M0_alg0l_12 — Local intelligence. Italian design. 1964.</title>
-<meta name="description" content="An unofficial desktop computer concept for local AI. Explore the CadQuery model, twin phone displays and open engineering questions.">
+<meta name="description" content="An independent, non-commercial tribute to the 1964 Brionvega Algol 11 by Marco Zanuso and Richard Sapper. A desktop computer concept for local AI.">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="style.css">
 <script type="module" src="app.js"></script>
@@ -12,7 +12,7 @@
 <body id="top">
 <header><div class="wrap row">
 <a class="brand" href="#top"><img src="icon.svg" width="36" height="32" alt="">M0_alg0l_12</a>
-<button class="menu" aria-expanded="false" aria-controls="links">Menu</button><nav id="links"><a href="#model" data-it="Modello 3D">3D viewer</a><a href="#design">Design</a><a href="#hardware">Hardware</a><a href="#ai" data-it="IA locale">Local AI</a><a href="#gallery" data-it="Galleria">Gallery</a><a href="#community">Community</a></nav>
+<button class="menu" aria-expanded="false" aria-controls="links">Menu</button><nav id="links"><a href="#design" data-it="Il tributo">The tribute</a><a href="#hardware">Hardware</a><a href="#ai" data-it="IA locale">Local AI</a><a href="#gallery" data-it="Galleria">Gallery</a><a href="#community">Community</a></nav>
 <div class="languages"><button id="it">IT</button> / <button id="en" aria-pressed="true">EN</button></div>
 </div></header>
 <main>
@@ -27,8 +27,8 @@
 <figcaption><span data-it="FIG. 01 / VISTA DI TRE QUARTI">FIG. 01 / THREE-QUARTER VIEW</span><i></i> CAD</figcaption>
 </figure>
 <div class="pitch">
-<p data-it="Un Mac mini, due iPhone e la sagoma di un televisore italiano del 1964. Un computer da scrivania per l’IA locale, ancora da costruire.">One Mac mini, two iPhones and the silhouette of a 1964 Italian TV. A desktop computer for local AI, still on the drawing board.</p>
-<div class="buttons"><a class="primary" href="#model"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 1 18 5.5V14.5L10 19 2 14.5V5.5ZM2 5.5 10 10 18 5.5M10 10V19"/></svg><span data-it="Esplora in 3D">Explore in 3D</span></a>
+<p data-it="Un tributo al design italiano. L’Algol 11 di Zanuso e Sapper torna sulla scrivania come computer per l’IA locale, con un Mac mini e due iPhone.">A tribute to Italian design. We reimagined Zanuso and Sapper’s Algol 11 as a desktop computer for local AI, with a Mac mini and two iPhones.</p>
+<div class="buttons"><a class="primary" href="#gallery"><span data-it="Esplora la galleria">Explore gallery</span> ↓</a>
 <a href="https://github.com/frhack/M0_alg0l_12"><span data-it="Vai a GitHub">View on GitHub</span> ↗</a>
 <a href="#community"><span data-it="Contribuisci">Contribute</span> ↓</a></div>
 </div>
@@ -37,21 +37,13 @@
 <div class="row heading"><h2 data-it="Galleria">Gallery</h2><small>01 — 04 / CYCLES</small></div>
 <div class="strip"></div>
 </section>
-<section id="model" class="wrap block">
-<div class="row heading"><h2 data-it="Modello 3D">Interactive 3D</h2><a href="model.glb" download>↓ GLB</a></div>
-<div id="stage" class="grid"><span id="status" data-it="Caricamento…">Loading…</span></div>
-<div id="bar" hidden>
-<button data-view="tq">¾</button><button data-view="front" data-it="Fronte">Front</button><button data-view="left" data-it="Sinistra">Left</button><button data-view="right" data-it="Destra">Right</button><button data-view="back" data-it="Retro">Back</button><button data-view="top" data-it="Alto">Top</button>
-<button id="zin" aria-label="Zoom +">+</button><button id="zout" aria-label="Zoom −">−</button>
-<button id="spin" aria-pressed="false" data-it="Rotazione">Auto rotate</button><button id="screen" aria-pressed="true" data-it="Schermi">Screens</button><button id="xray" aria-pressed="false" data-it="Interno">Inside</button><button id="mac" aria-pressed="false">Mac mini</button>
-</div>
-<p id="hint" data-it="Trascina per ruotare, pizzica per lo zoom. Il Mac mini è un volume di ingombro semplificato.">Drag to rotate, pinch to zoom. The Mac mini is a simplified clearance model.</p>
-</section>
-<section id="design" class="wrap block split"><h2>Design</h2><div>
-<p data-it="Nel 1964 Marco Zanuso e Richard Sapper inclinarono lo schermo del Brionvega Algol 11 verso chi lo guardava. Abbiamo ricostruito il profilo dalle foto del museo e riutilizzato quell’angolo sulla scrivania.">In 1964, Marco Zanuso and Richard Sapper tilted the screen of the Brionvega Algol 11 towards the viewer. We traced the profile from museum photographs and brought that angle to the desk.</p>
-<p data-it="Per stringere la cornice attorno ai due telefoni abbiamo ridotto il frontale da 182 a 154 mm. Una mascherina nera aperta prende il posto della calotta fumé.">To bring the bezel closer to the two phones, we narrowed the front from 182 to 154 mm. An open black mask takes the place of the smoked cover.</p>
+<section id="design" class="wrap block split"><h2 data-it="Il tributo">The tribute</h2><div>
+<p data-it="Nel 1964 Marco Zanuso e Richard Sapper inclinarono lo schermo del Brionvega Algol 11 verso l’alto. Così, anche appoggiato a terra, il televisore guardava chi era seduto di fronte.">In 1964, Marco Zanuso and Richard Sapper tilted the screen of the Brionvega Algol 11 upwards. Even on the floor, the television looked up at the person sitting in front of it.</p>
+<p data-it="La nostra battuta tra appassionati è partita da quell’angolo. Che cosa succede se al posto del tubo catodico mettiamo due telefoni? Abbiamo ricostruito il profilo dalle foto del museo, stretto il frontale e sostituito la calotta fumé con una mascherina nera. Tra i due schermi resta una sottile riga.">Our joke started with that angle. What happens if two phones take the place of the picture tube? We traced the profile from museum photographs, narrowed the front and replaced the smoked cover with a black mask. A thin line remains between the screens.</p>
+<p data-it="M0_alg0l_12 è un tributo indipendente e non commerciale. Il computer esiste per ora solo come modello digitale.">M0_alg0l_12 is an independent, non-commercial tribute. The computer exists only as a digital model so far.</p>
+<a href="https://archivi.triennale.org/item/87494">Triennale Milano · Algol 11 ↗</a>
 <a href="https://collezioni-online.museoscienza.org/detail/IT-MUST-NTR001-019329/brionvega-algol-11">Museo Scienza e Tecnologia · IGB-9703 ↗</a></div></section>
-<section id="hardware" class="wrap block split"><div><h2>Hardware</h2><a href="https://github.com/frhack/M0_alg0l_12/tree/main/exports">STEP / STL ↗</a></div>
+<section id="hardware" class="wrap block split"><h2>Hardware</h2>
 <dl>
 <dt data-it="Configurazione proposta">Proposed build</dt><dd>Mac mini M4 Pro · 64 GB<br><span data-it="2 × iPhone 12 mini in orizzontale, sovrapposti">2 × iPhone 12 mini, stacked landscape</span></dd>
 <dt data-it="Ingombro CAD · L × A × P">CAD · W × H × D</dt><dd>≈ 155 × 143 × 216 mm</dd>
@@ -64,7 +56,7 @@
 <p data-it="Il Mac mini dovrebbe eseguire l’inferenza con ds4 di antirez via Metal. Ai telefoni arriverebbero due porzioni della stessa interfaccia. Restano da scegliere il modello e il protocollo di sincronizzazione. Nessun benchmark su questa configurazione.">The plan is to run antirez’s ds4 on the Mac mini via Metal. Each phone would show part of the same interface. Model selection and display synchronisation remain open. No benchmarks exist for this build.</p>
 <a href="https://github.com/antirez/ds4">antirez / ds4 ↗</a></div></section>
 <section class="wrap block split"><h2 data-it="Stato del progetto">Project status</h2>
-<dl><dt data-it="Completato">Completed</dt><dd data-it="CAD cavo, feritoie, controllo ingombri, render e visualizzatore">Hollow CAD, vents, fit checks, renders and viewer</dd>
+<dl><dt data-it="Completato">Completed</dt><dd data-it="CAD cavo, feritoie, controllo ingombri, render">Hollow CAD, vents, fit checks, renders</dd>
 <dt data-it="In corso">Work in progress</dt><dd data-it="Studio del montaggio e della stampa">Assembly and print planning</dd>
 <dt data-it="Problemi aperti">Open problems</dt><dd data-it="Sincronizzazione, accesso alle porte e raffreddamento">Display sync, port access and cooling</dd>
 <dt data-it="Cerchiamo aiuto">Help wanted</dt><dd data-it="Prove iOS, campioni di stampa e test termici">iOS experiments, print samples and thermal tests</dd></dl></section>
@@ -77,6 +69,7 @@
 </main>
 <footer class="wrap block"><p>This project started as a joke.<br>Unfortunately, we are beginning to take it seriously.</p>
 <small data-it="Progetto amatoriale indipendente, senza affiliazione o approvazione da parte di Macchina Zero, antirez, Apple o Brionvega.">Independent hobby project. No affiliation with or endorsement by Macchina Zero, antirez, Apple or Brionvega.</small>
+<p class="credit"><a href="https://github.com/frhack/M0_alg0l_12/blob/main/DISCLAIMER.md" data-it="Crediti e diritti ↗">Credits and rights ↗</a></p>
 <p class="credit"><span data-it="Grafica dei display adattata da">Display artwork adapted from</span> <a href="https://github.com/antirez/macchinazero">Macchina Zero</a> © 2026 Salvatore Sanfilippo · <a href="macchinazero-MIT.txt">MIT</a></p></footer>
 <dialog><img alt=""><div class="row"><button id="prev" aria-label="Previous">←</button><span></span><button id="next" aria-label="Next">→</button><button id="close" aria-label="Close">✕</button></div></dialog>
 <pre hidden role="status">ACCESS GRANTED

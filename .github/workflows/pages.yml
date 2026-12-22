@@ -2,7 +2,6 @@ name: Pages
 on:
   push:
     branches: [main]
-  workflow_dispatch:
 permissions:
   contents: read
   pages: write
@@ -18,16 +17,17 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 24
-      - run: npm ci && npm run build
-      - run: |
+      - name: Check public assets
+        run: |
           node --check website/app.js
-          for file in website/model.glb website/renders/{hero,noglass_{frontale,tre_quarti,laterale,posteriore}}.webp; do test -s "$file" || exit 1; done
+          for file in website/renders/{hero,noglass_{frontale,tre_quarti,laterale,posteriore}}.webp; do test -s "$file" || exit 1; done
+          if git ls-files | grep -Ei '^(cad/|exports/|analysis/|blender/)|[.](glb|gltf|stl|step|stp|obj|3mf|blend|npz|zip)$'; then
+            echo "Keep geometry and fabrication files outside this public project."
+            exit 1
+          fi
       - name: Version asset URLs for this deployment
         run: |
-          sed -i -E "s@(app[.]js|style[.]css|renders/hero[.]webp|model[.]glb)@\1?v=${GITHUB_SHA}@g" website/index.html
+          sed -i -E "s@(app[.]js|style[.]css|renders/hero[.]webp)@\1?v=${GITHUB_SHA}@g" website/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: website

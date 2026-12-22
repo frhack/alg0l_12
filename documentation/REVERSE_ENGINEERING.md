@@ -10,10 +10,10 @@ Attenzione ai nomi dei file museali: `_02` e' il profilo destro, `_03` il sinist
 
 ## Metodo
 
-1. **Contorno della scocca opaca**: segmentazione automatica (colore Lab + GrabCut), `analysis/extract_contours.py`.
-2. **Calotta fume'**: semitrasparente, non segmentabile a questa risoluzione. 16 punti per foto digitalizzati a mano su ingrandimento quadrettato (`references/landmarks_side.json`), incertezza circa ±1 px.
-3. **Fit**: poligono a 10 vertici raccordati (segmenti e archi tangenti), minimi quadrati robusti sulle due foto di profilo, `analysis/fit_geometry.py`.
-4. **CAD**: lo stesso profilo (`cad/profile.py`) genera il solido; la silhouette del solido viene riproiettata sulle foto, `analysis/silhouette_comparison.py`.
+1. **Contorno della scocca opaca**: segmentazione automatica (colore Lab + GrabCut).
+2. **Calotta fume'**: semitrasparente, non segmentabile a questa risoluzione. 16 punti per foto digitalizzati a mano su ingrandimento quadrettato, incertezza circa ±1 px.
+3. **Fit**: poligono a 10 vertici raccordati (segmenti e archi tangenti), minimi quadrati robusti sulle due foto di profilo.
+4. **CAD**: lo stesso profilo genera il solido; la silhouette del solido viene riproiettata sulle foto.
 
 ## Risultati (stime fotografiche, non quote ufficiali)
 
@@ -36,8 +36,8 @@ La scheda indica altezza 235 mm, larghezza 265 mm, lunghezza 315 mm. Con profond
 
 ## Deviazioni volute dall'originale
 
-- Larghezza frontale 154 mm invece di 182 mm (config `miniature.width_override`).
+- Larghezza frontale 154 mm invece di 182 mm.
 - Calotta fume' sostituita da una mascherina nera aperta, con bombatura ridotta da 7,5 a 3 mm e raccordo frontale da 6,8 a 4 mm.
-- Griglia a 14 feritoie replicata anche sul lato destro (config `geometry.louvre_right`).
+- Griglia a 14 feritoie replicata anche sul lato destro.
 - Raggio degli spigoli longitudinali unico (media tra retro e fronte).
 - Non modellati: maniglia, comandi, piedini, feritoie superiori, giunzione tra i semigusci, bombatura dei fianchi.

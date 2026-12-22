@@ -13,3 +13,19 @@ references/user_images/
 node_modules/
 website/viewer.js
 website/three-license.txt
+# The public repository hosts a design tribute and its illustrations.
+/cad/
+/analysis/
+/blender/
+/exports/
+/config.yaml
+/references/*.json
+/references/*.npz
+*.glb
+*.gltf
+*.stl
+*.step
+*.stp
+*.3mf
+*.obj
+*.bundle

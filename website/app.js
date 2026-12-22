@@ -59,24 +59,8 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') $('pre').hidden = true;
 });
 
-function fallback() {
-  $('#stage')?.remove();
-  $('#bar').hidden = true;
-  $('#hint').dataset.it = '3D non disponibile. Sfoglia i render dello stesso modello.';
-  $('#hint').dataset.en = '3D unavailable. Browse the renders of this model.';
-  language(document.documentElement.lang);
-  const gallery = $('#gallery');
-  gallery.replaceChildren($('.strip'));
-  gallery.className = '';
-  $('#model').append(gallery);
-  if (location.hash === '#model' || location.hash === '#gallery') $('#model').scrollIntoView();
-}
-new IntersectionObserver(([entry], observer) => {
-  if (!entry.isIntersecting) return;
-  observer.disconnect();
-  if (!document.createElement('canvas').getContext('webgl2')) return fallback();
-  import('./viewer.js' + revision).then(module => module.start(fallback)).catch(fallback);
-}, {rootMargin:'500px'}).observe($('#stage'));
+// Preserve links to the former model section without distributing geometry.
+if (location.hash === '#model') location.replace('#gallery');
 const menu = $('.menu');
 menu.onclick = () => menu.setAttribute('aria-expanded',menu.getAttribute('aria-expanded') !== 'true');
 $('nav').onclick = () => menu.setAttribute('aria-expanded','false');

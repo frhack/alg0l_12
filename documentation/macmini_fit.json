@@ -1,0 +1,11 @@
+{
+ "mac_plus_wall_inside_shell": 1.0,
+ "clash_with_phones_or_hood_mm3": 0.0,
+ "wall": 2.4,
+ "w": 127.0,
+ "d": 127.0,
+ "h": 50.0,
+ "r": 22.0,
+ "x0": 8.0,
+ "z0": 10.0
+}

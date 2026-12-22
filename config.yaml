@@ -1,0 +1,25 @@
+project: {name: M0_alg0l_12, units: mm}
+original: {width: 265.0, height: 235.0, depth: 315.0}   # quote "ca." della scheda museale IGB-9703
+miniature:
+  target_width: 164.0          # valore preliminare del brief
+  preserve_original_ratios: true
+  scale_mode: phone_fit        # phone_fit | target_width  (vedi cad/parameters.py)
+  width_override: 154.0        # mm; null = larghezza fedele (182.4). RICHIESTA: scocca piu' stretta per ridurre le fasce nere laterali -> deviazione dalle proporzioni originali
+phone: {model: iPhone 12 mini, count: 2, width: 64.2, height: 131.5, thickness: 7.4, weight_g: 133,
+        display_width_px: 1080, display_height_px: 2340, ppi: 476, central_separator: 0.0, target_body_gap: 0.0,
+        layout: stacked_landscape}   # side_by_side_portrait | stacked_landscape
+geometry:                      # null = ricavato da references/measurements.json (reverse engineering fotografico)
+  screen_tilt_deg: null
+  rear_height: null
+  front_lift: null
+  upper_transition_radius: null
+  lower_transition_radius: null
+  corner_radius: 0.035         # x profondita'; STIMA provvisoria, da ricavare dalle viste frontale/superiore
+  bezel_width: null
+  bezel_depth: null
+  screen_corner_radius: null
+  louvre_right: grille         # grille | pairs. Sull'esemplare museale il lato destro ha solo due coppie di feritoie (foto 09703_02);
+                               # 'grille' replica anche a destra la griglia a 14 feritoie del lato sinistro (richiesta esplicita)
+manufacturing: {process: FDM, nozzle: 0.4, layer_height: 0.2, wall_thickness: 2.4, assembly_clearance: 0.3, phone_clearance: 0.4, screw_type: M3}
+materials: {body: PETG, bezel: PETG, pads: TPU, window: PMMA}
+colors: {body: "#E84216", bezel: "#151515", screen: "#101010", handle: "#B8B8B8"}

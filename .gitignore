@@ -1,0 +1,15 @@
+__pycache__/
+*.blend
+*.blend1
+analysis/out/
+references/original_photos/*.png
+*.zip
+.venv*/
+blender/*.png
+/renders/
+references/user_images/
+.env*
+.DS_Store
+node_modules/
+website/viewer.js
+website/three-license.txt
